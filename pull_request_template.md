@@ -4,7 +4,7 @@ Qué cambia, por qué y qué comportamiento se espera después.
 
 ## Issue
 
-`Cierra #NNNN` (o `Refs #NNNN` si esta propuesta no cierra la issue).
+`Cierra #NNNN` (`Closes #NNNN` para cierre automático en GitHub; o `Refs #NNNN` si esta propuesta no cierra la issue).
 
 ## Alcance
 
